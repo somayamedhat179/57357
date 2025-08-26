@@ -1,0 +1,87 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* start header home section */
+.header-home{
+    height: 550px;
+    background-image: url(../img/1.jpg);
+    background-size: cover;
+}
+
+.header-home h3{
+    background:linear-gradient(#6caa93c4,#6bab9471);
+    color: #fff;
+    font-size: 40px;
+    padding: 30px;
+    border-radius: 25px;
+    margin: auto;
+    margin-top: 25%;
+    width: 80%;
+    line-height: 1.5;
+}
+
+@media only screen and (max-width:575px){
+    .header-home h3{
+        font-size: 30px;
+        width: 75%;
+    }
+}
+/* end header home section */
+
+/* start school home section */
+.school-home hr{
+    width: 200px;
+    height: 2px;
+    margin: auto;
+    background-color: rgba(238, 183, 134, 0.788);
+
+}
+/* end school home section  */
+
+/* start touch home section */
+ .touch{
+    height: 750px;
+    background: url(../img/blue_transparent.png),url(../img/background2.png);
+    background-size: cover;
+ }
+
+@media only screen and (max-width:991px){
+    .touch{
+        height: fit-content;
+        padding-bottom: 50px;
+    }
+}
+/* end touch home section */
+
+/* start footer home section  */
+.footer-home{
+    height: 400px;
+    background-color: hsl(167.22deg 78.26% 27.06%);
+    border-top-left-radius: 100px;
+    border-top-right-radius: 100px;
+}
+.footer-home a{
+    text-decoration: none;
+    color: #ffffffee;
+    display: block;
+    line-height: 2.5;
+    font-weight: 500;
+}
+.footer-home p{
+    color: #ffffffee;
+    font-size: 18px;
+    line-height: 2;
+}
+.footer-home h5{
+    color: hsl(23.23deg 22.58% 52.39%);
+}
+
+@media only screen and (max-width:991px){
+    .footer-home{
+        height: fit-content;
+    }
+}
+/* end footer home section  */
